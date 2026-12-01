@@ -268,3 +268,6 @@ function showTotals(counts){for(const [id,el] of totalEls){const n=counts[id];if
 showTotals(publicCounts);
 fetch('https://ghs-learning.github.io/clpl/recommendation-totals.json',{cache:'no-store',credentials:'omit',signal:AbortSignal.timeout(8000)}).then(r=>{if(!r.ok)throw Error();return r.json()}).then(data=>{if(data.session==='2026-27'&&data.counts&&typeof data.counts==='object')showTotals(data.counts)}).catch(()=>{});
 })();
+
+// Term 2 Teacher’s Corner: EAL support and responsive engagement checks.
+(()=>{const s=document.createElement("script");s.src="https://ghs-learning.github.io/clpl/teachers-corner-2026-12.js?v=20261201";document.body.append(s)})();
