@@ -271,3 +271,6 @@ fetch('https://ghs-learning.github.io/clpl/recommendation-totals.json',{cache:'n
 
 // Term 2 Teacher’s Corner: EAL support and responsive engagement checks.
 (()=>{const s=document.createElement("script");s.src="https://ghs-learning.github.io/clpl/teachers-corner-2026-12.js?v=20261202-stephen";document.body.append(s)})();
+
+// Centre for Teaching Excellence: partnership resources and OLJ support.
+(()=>{const s=document.createElement("script");s.src="https://ghs-learning.github.io/clpl/cfte.js?v=20261203";document.body.append(s)})();
