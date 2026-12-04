@@ -274,3 +274,6 @@ fetch('https://ghs-learning.github.io/clpl/recommendation-totals.json',{cache:'n
 
 // Centre for Teaching Excellence: partnership resources and OLJ support.
 (()=>{const s=document.createElement("script");s.src="https://ghs-learning.github.io/clpl/cfte.js?v=20261203";document.body.append(s)})();
+
+// Qualifications Scotland: latest weekly bulletin and retained archive.
+(()=>{const s=document.createElement("script");s.src="https://ghs-learning.github.io/clpl/qualifications-scotland.js?v=20261204";document.body.append(s)})();
